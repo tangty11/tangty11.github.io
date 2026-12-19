@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48">
+  <defs>
+    <linearGradient id="pink" x2=".25" y2="1">
+      <stop stop-color="#f8b7bc"/><stop offset="1" stop-color="#d86c83"/>
+    </linearGradient>
+    <path id="p" d="M24 25C15 21 12 8 20 3L24 6.5 28 3C36 8 33 21 24 25Z"/>
+    <g id="s" stroke="#a54b58" stroke-width="1.2" stroke-linecap="round">
+      <path d="M24 25L22 16M24 25L26 18"/><circle cx="22" cy="16" r=".85"/><circle cx="26" cy="18" r=".7"/>
+    </g>
+  </defs>
+  <g transform="rotate(-13 24 25)">
+    <g fill="url(#pink)">
+      <use href="#p"/><use href="#p" transform="rotate(72 24 25)"/><use href="#p" transform="rotate(144 24 25)"/>
+      <use href="#p" transform="rotate(216 24 25)"/><use href="#p" transform="rotate(288 24 25)"/>
+    </g>
+    <g fill="#ae4c59">
+      <use href="#s"/><use href="#s" transform="rotate(72 24 25)"/><use href="#s" transform="rotate(144 24 25)"/>
+      <use href="#s" transform="rotate(216 24 25)"/><use href="#s" transform="rotate(288 24 25)"/>
+    </g>
+    <circle cx="24" cy="25" r="2.3" fill="#ffe0aa"/>
+  </g>
+</svg>

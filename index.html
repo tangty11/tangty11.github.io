@@ -1,183 +1,227 @@
-<!DOCTYPE html>
-<!--
-    Plain-Academic by Vasilios Mavroudis
-    Released under the Simplified BSD License/FreeBSD (2-clause) License.
-    https://github.com/mavroudisv/plain-academic
--->
-
+<!doctype html>
 <html lang="en">
 <head>
-    <!-- Global site tag (gtag.js) - Google Analytics -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-3DN8Q2XBQK"></script>
-    <script>
-      window.dataLayer = window.dataLayer || [];
-      function gtag(){dataLayer.push(arguments);}
-      gtag('js', new Date());
-
-      gtag('config', 'G-3DN8Q2XBQK');
-    </script>
-
-    <title>Yuhan Wang</title>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.6/css/bootstrap.min.css">
-    <script src="https://ajax.googleapis.com/ajax/libs/jquery/1.12.0/jquery.min.js"></script>
-    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.6/js/bootstrap.min.js"></script>
-    <link href='https://fonts.googleapis.com/css?family=Oswald:700' rel='stylesheet' type='text/css'>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Yuhan Wang · 王语涵</title>
+  <meta name="description" content="Yuhan Wang, PhD student at Shanghai Jiao Tong University. Research in robot learning, dexterous manipulation and sim-to-real transfer.">
+  <meta name="author" content="Yuhan Wang">
+  <link rel="canonical" href="https://tangty11.github.io/">
+  <meta property="og:title" content="Yuhan Wang · 王语涵">
+  <meta property="og:description" content="Robot learning and dexterous manipulation at Shanghai Jiao Tong University.">
+  <meta property="og:image" content="https://tangty11.github.io/assets/yuhan.webp">
+  <meta property="og:url" content="https://tangty11.github.io/">
+  <link rel="icon" type="image/svg+xml" href="assets/blossom.svg">
+  <link rel="preload" href="assets/fonts/newsreader.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/dmsans.woff2" as="font" type="font/woff2" crossorigin>
+  <script>
+    try {
+      if (localStorage.getItem('yuhan-language') === 'zh-CN') document.documentElement.lang = 'zh-CN'
+      if (localStorage.getItem('yuhan-theme') === 'dark') document.documentElement.dataset.theme = 'dark'
+    } catch {}
+  </script>
+  <link rel="stylesheet" href="assets/site.css">
+  <script src="assets/site.js" defer></script>
+  <script src="assets/analytics.js" defer></script>
 </head>
 <body>
+  <svg class="symbols" width="0" height="0" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <symbol id="i-mail" viewBox="0 0 24 24"><rect x="2.5" y="4.5" width="19" height="15" rx="2.8"/><path d="m4 6 8 6 8-6"/></symbol>
+      <symbol id="i-scholar" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M0 9 12 0l12 9-5.12 4a8.1 8.1 0 0 0-13.76 0z"/><circle cx="12" cy="17" r="6.6" fill="currentColor" stroke="none"/></symbol>
+      <symbol id="i-github" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M12 .7a11.6 11.6 0 0 0-3.67 22.6c.58.1.79-.25.79-.56v-2.16c-3.23.7-3.9-1.37-3.9-1.37-.53-1.34-1.29-1.7-1.29-1.7-1.05-.72.08-.71.08-.71 1.16.08 1.78 1.2 1.78 1.2 1.04 1.78 2.72 1.27 3.38.97.1-.75.41-1.26.74-1.55-2.58-.29-5.29-1.28-5.29-5.73 0-1.27.45-2.3 1.2-3.11-.12-.3-.52-1.48.11-3.07 0 0 .98-.31 3.19 1.19a11.1 11.1 0 0 1 5.83 0c2.22-1.5 3.18-1.19 3.18-1.19.64 1.59.24 2.77.12 3.07a4.5 4.5 0 0 1 1.19 3.11c0 4.46-2.71 5.43-5.29 5.72.42.36.79 1.07.79 2.15v3.18c0 .31.21.67.8.56A11.6 11.6 0 0 0 12 .7Z"/></symbol>
+      <symbol id="i-moon" viewBox="0 0 24 24"><path d="M20.9 14.3a9.2 9.2 0 0 1-11.3-11 9.2 9.2 0 1 0 11.3 11Z"/></symbol>
+      <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></symbol>
+      <symbol id="i-play" viewBox="0 0 24 24"><path d="M7 4l13 8-13 8z" fill="currentColor"/></symbol>
+      <symbol id="i-pause" viewBox="0 0 24 24"><path d="M7.5 5v14M16.5 5v14" stroke-width="3.5"/></symbol>
+      <symbol id="i-expand" viewBox="0 0 24 24"><path d="M9 4H4v5m11-5h5v5M9 20H4v-5m11 5h5v-5"/></symbol>
+      <symbol id="i-paper" viewBox="0 0 24 24"><path d="M14 2.5H6a1.5 1.5 0 0 0-1.5 1.5v16A1.5 1.5 0 0 0 6 21.5h12a1.5 1.5 0 0 0 1.5-1.5V8L14 2.5Z"/><path d="M13.5 3v5.5H19M8.5 13h7m-7 4H14"/></symbol>
+      <symbol id="i-project" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.6"/><ellipse cx="12" cy="12" rx="4.3" ry="9.6"/><path d="M2.6 12h18.8"/></symbol>
+      <symbol id="i-video" viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="4"/><path d="m10 9 5 3-5 3Z" fill="currentColor"/></symbol>
+      <symbol id="i-up" viewBox="0 0 24 24"><path d="M12 20V4m-7 7 7-7 7 7"/></symbol>
+      <symbol id="i-close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+      <symbol id="i-translate" viewBox="0 0 24 24"><path d="M3 5h12M9 3v2m3 0c-1 6-4.2 10-9 12m3-9c1 3 2.8 5.2 5.3 7M12 21l5-12 5 12m-8-4h6"/></symbol>
+    </defs>
+  </svg>
+  <a class="skip" href="#main"><span class="en" lang="en">Skip to content</span><span class="zh" lang="zh-CN">跳至正文</span></a>
+  <header>
+    <nav class="wrap" aria-label="Main">
+      <a class="signature" href="#about"><img src="assets/blossom.svg" alt="" width="32" height="32">Yuhan Wang</a>
+      <div class="nav-links">
+        <a href="#about" aria-current="location"><span class="en" lang="en">About</span><span class="zh" lang="zh-CN">关于我</span></a>
+        <a href="#publications"><span class="en" lang="en">Publications</span><span class="zh" lang="zh-CN">研究成果</span></a>
+        <a href="#experience"><span class="en" lang="en">Experience</span><span class="zh" lang="zh-CN">个人经历</span></a>
+      </div>
+      <div class="tools" hidden>
+        <button id="language" type="button"><svg class="icon translate" aria-hidden="true"><use href="#i-translate"/></svg><span class="en" lang="zh-CN">中文</span><span class="zh" lang="en">EN</span></button>
+        <button id="theme" type="button">
+          <span class="light-only"><svg class="icon moon" aria-hidden="true"><use href="#i-moon"/></svg><span class="sr-only"><span class="en" lang="en">Dark mode</span><span class="zh" lang="zh-CN">深色模式</span></span></span>
+          <span class="dark-only"><svg class="icon sun" aria-hidden="true"><use href="#i-sun"/></svg><span class="sr-only"><span class="en" lang="en">Light mode</span><span class="zh" lang="zh-CN">浅色模式</span></span></span>
+        </button>
+      </div>
+    </nav>
+  </header>
 
-
-<!-- style -->
-<style>
-
-</style>
-
-<!-- Navigation -->
-	<nav class="navbar navbar-inverse navbar-static-top" role="navigation">
-	  <div class="container">
-		<div class="navbar-header">
-		  <button type="button" class="navbar-toggle collapsed" data-toggle="collapse" data-target="#bs-example-navbar-collapse-1">
-						<span class="sr-only">Toggle navigation</span>
-						<span class="icon-bar"></span>
-						<span class="icon-bar"></span>
-						<span class="icon-bar"></span>
-					</button>
-		</div>
-
-		<!-- Collect the nav links, forms, and other content for toggling -->
-		<div class="collapse navbar-collapse" id="bs-example-navbar-collapse-1">
-		  <ul class="nav navbar-nav">
-				  <li><a href="index.html">Home</a></li>
-				  <li><a href="personal/index.html">Personal</a></li>
-                  <!-- <li><a href="https://toruowo.github.io/blog/">Blog</a></li> -->
-		  </ul>
-		</div>
-	  </div>
-	</nav>
-
-  <!-- Page Content -->
-    <div class="container">
-
-        <div class="row">
-
-            <!-- Sidebar -->
-            <div class="col-md-3">
-                <img src="images/me.jpg" alt="" style="width: 200px">
-                 <!-- style="display: block; margin: 0 auto; width: 200px"> -->
-                <br>
-                <div style="font-family: sans-serif; font-size: 32px;">
-                  <b>Yuhan Wang</b><br>
-                  <b>王语涵</b><br>
-                </div>
-                <br>
-                <b>tang1232321@gmail.com</b>
-                <p><br>
-
-                <a href="https://github.com/tangty11" title="GitHub"><svg viewBox="0 0 512 512" width="42"><path d="M256 70.7c-102.6 0-185.9 83.2-185.9 185.9 0 82.1 53.3 151.8 127.1 176.4 9.3 1.7 12.3-4 12.3-8.9V389.4c-51.7 11.3-62.5-21.9-62.5-21.9 -8.4-21.5-20.6-27.2-20.6-27.2 -16.9-11.5 1.3-11.3 1.3-11.3 18.7 1.3 28.5 19.2 28.5 19.2 16.6 28.4 43.5 20.2 54.1 15.4 1.7-12 6.5-20.2 11.8-24.9 -41.3-4.7-84.7-20.6-84.7-91.9 0-20.3 7.3-36.9 19.2-49.9 -1.9-4.7-8.3-23.6 1.8-49.2 0 0 15.6-5 51.1 19.1 14.8-4.1 30.7-6.2 46.5-6.3 15.8 0.1 31.7 2.1 46.6 6.3 35.5-24 51.1-19.1 51.1-19.1 10.1 25.6 3.8 44.5 1.8 49.2 11.9 13 19.1 29.6 19.1 49.9 0 71.4-43.5 87.1-84.9 91.7 6.7 5.8 12.8 17.1 12.8 34.4 0 24.9 0 44.9 0 51 0 4.9 3 10.7 12.4 8.9 73.8-24.6 127-94.3 127-176.4C441.9 153.9 358.6 70.7 256 70.7z"/></svg></a>
-
-                <a href="https://scholar.google.com/citations?hl=en&user=yb-SYu8AAAAJ"><svg viewBox="-2.5 0 28 28" width="38"><path d="M5.242 13.769L0 9.5 12 0l12 9.5-5.242 4.269C17.548 11.249 14.978 9.5 12 9.5c-2.977 0-5.548 1.748-6.758 4.269zM12 10a7 7 0 1 0 0 14 7 7 0 0 0 0-14z"/></svg></a>
-
-                </p>
-            </div>
-
-            <!-- Main Column -->
-            <div class="col-md-9" style="height: 105vh;">
-
-                <section>
-                    <h2>About Me</h2>
-                    <p>
-                    I am an undergraduate student from <a href="https://en.xjtu.edu.cn/">Xi'an Jiaotong University</a>, majoring in Artificial Intelligence. I'm also a visiting student of <a href="https://pair-lab.com/">PAIR Lab</a>, advised by Prof. <a href="https://www.yangyaodong.com/">Yaodong Yang</a> at <a href=https://english.pku.edu.cn/>Peking University</a>.
-
-                    </p>
-
-                    <p></p>
-                </section>
-
-                <section>
-                    <h2>Research Interests</h2>
-		            <p>
-                    My research interest lies in robotics. I am devoted to achieving robust and generalizable motion of physical robots, and based on this goal, I'm interested in various technologies such as Reinforcement Learning, Imitation Learning and Vision-Language-Action model. Currently, I focus on dexterous manipulation based on Reinforcement Learning and closing the sim-to-real gap.
-	        	    </p>
-
-                </section>
-
-
-                <section>
-                    <h2>Publications</h2>
-                    
-
-                    <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
-
-                        <tr>
-                          <td style="padding:10px;width:30%;vertical-align:middle">
-                            <img src='images/ExDex.gif' width="100%">
-                          <td style="padding:0px;width:100%;vertical-align:middle">
-                
-                            <a href="https://arxiv.org/abs/2503.23120"><b>Dexterous Non-Prehensile Manipulation for Ungraspable Objects via Extrinsic Dexterity</b></a>
-                            <br>
-                            <b>Yuhan Wang</b>, 
-                            <a href="https://student-of-holmes.github.io/">Yu Li</a>,
-<!--                             <a href="https://tangty11.github.io/">Ruochong Li</a>, -->
-                            <a href="https://www.yangyaodong.com/">Yaodong Yang<sup>†</sup></a>,
-                            <a href="https://cypypccpy.github.io/">Yuanpei Chen<sup>†</sup></a>.
-
-                            <br>
-                            <a href="https://tangty11.github.io/ExDex/">[Project]</a>
-                            <a href="https://arxiv.org/abs/2503.23120">[Paper]</a>
-                            <!-- <a href="https://tangty11.github.io/ExDex/">[Code]</a> -->
-                            <br>
-                            Arxiv 2025.
-                              
-                          </td>
-                        </tr>
-                    </table>
-
-                </section>
-
-
-
-                <section>
-                    <h2>Educations</h2>
-                    <p>
-                    <b>Xi'an Jiaotong University</b>, 2020-2022
-                    <br>
-                    Young Gifted Program
-                    <br>
-                    <b>Xi'an Jiaotong University</b>, 2022-present
-                    <br>
-                    B.S. in Artificial Intelligence Class, Qian Xuesen Honors College
-                    <br>
-                    <b>Peking University</b>, 2024-present
-                    <br>
-                    Visiting Student in <a href="https://pair-lab.com/">PAIR Lab</a>
-                    </p>
-                </section>
-
-
-                <section>
-                    <h2>Miscellaneous</h2>
-                    <p>
-                    I am quite crazy about robotics and have participated in robot competitions including <a href="http://cnrobocon.net/">RoboCon</a>, <a href="https://www.robomaster.com/en-US/home">RoboMaster</a>, and <a href="https://www.robocup.org/">RoboCup</a>.
-                    <br>
-                    Outside of research, I enjoy playing pingpong and drawing.
-                    </p>
-                </section>
-
-
-                <br><br>
-                <p class="col-12 text-right" style="color:#b5bec9;font-size:0.8em;">
-                Copyright &copy; <script>document.write(new Date().getFullYear());</script> Made by Yuhan Wang
-                <br>
-                <a style="color:#b5bec9;" href="https://github.com/mavroudisv/plain-academic">Template from Plain Academic</a> 
-                and <a style="color:#b5bec9;" href="https://toruowo.github.io/">Toru Lin</a>
-                </p>
-                <br>
-
-            </div>
+  <main id="main">
+    <section id="about" aria-labelledby="name">
+      <div class="intro wrap">
+        <div class="bio">
+          <h1 id="name"><span lang="en">Yuhan Wang</span> <span class="han" lang="zh-CN">王语涵</span></h1>
+          <p class="en">I’m a PhD student at <a href="https://en.sjtu.edu.cn/">Shanghai Jiao Tong University</a>, advised by <a href="https://sai.sjtu.edu.cn/cn/facultydetails/zzjs/yanjunchi">Prof. Junchi Yan</a> in the School of Artificial Intelligence.</p>
+          <p class="zh" lang="zh-CN">我在<a href="https://www.sjtu.edu.cn/">上海交通大学</a>人工智能学院攻读博士学位，师从<a href="https://sai.sjtu.edu.cn/cn/facultydetails/zzjs/yanjunchi">严骏驰教授</a>。</p>
+          <p class="en">I study <strong>dexterous manipulation</strong> and <strong>reinforcement learning</strong>. I’m interested in how robotic hands learn to use their surroundings and how to transfer those skills from simulation to real robots.</p>
+          <p class="zh" lang="zh-CN">我的研究方向是<strong>灵巧操作</strong>与<strong>机器人学习</strong>。我尤其关注如何让灵巧手通过强化学习利用周围环境完成操作，以及如何将仿真中学到的技能迁移到真实机器人上。</p>
+          <div class="contact">
+            <a href="mailto:tang1232321@gmail.com" title="tang1232321@gmail.com"><svg class="icon mail" aria-hidden="true"><use href="#i-mail"/></svg><span class="en" lang="en">Email</span><span class="zh" lang="zh-CN">邮箱</span></a>
+            <a href="https://scholar.google.com/citations?hl=en&amp;user=yb-SYu8AAAAJ"><svg class="icon scholar" aria-hidden="true"><use href="#i-scholar"/></svg>Google Scholar</a>
+            <a href="https://github.com/tangty11"><svg class="icon github" aria-hidden="true"><use href="#i-github"/></svg>GitHub</a>
+          </div>
         </div>
+        <div class="portrait">
+          <img class="photo" src="assets/yuhan.webp" width="840" height="1260" fetchpriority="high" alt="Yuhan Wang">
+          <img class="blossoms" src="assets/sakura.webp" width="880" height="587" alt="">
+          <span class="petal a"></span><span class="petal b"></span><span class="petal c"></span><span class="petal d"></span>
+        </div>
+      </div>
+    </section>
+    <div class="wrap">
+      <section id="publications" aria-labelledby="pub-title">
+        <div class="section-head">
+          <h2 id="pub-title"><span class="en" lang="en">Publications</span><span class="zh" lang="zh-CN">研究成果</span></h2>
+          <span class="rule"></span>
+          <button id="motion" type="button" hidden>
+            <span class="when-playing"><svg class="icon pause" aria-hidden="true"><use href="#i-pause"/></svg><span class="en" lang="en">Pause motion</span><span class="zh" lang="zh-CN">暂停动效</span></span>
+            <span class="when-paused"><svg class="icon play" aria-hidden="true"><use href="#i-play"/></svg><span class="en" lang="en">Play motion</span><span class="zh" lang="zh-CN">开启动效</span></span>
+          </button>
+        </div>
+
+        <article id="exdex" aria-labelledby="exdex-title">
+          <a class="preview" href="assets/demos/exdex.mp4" aria-haspopup="dialog" data-name="ExDex">
+            <span class="sr-only"><span class="en" lang="en">Watch the ExDex demo</span><span class="zh" lang="zh-CN">查看 ExDex 演示</span></span>
+            <video muted loop playsinline preload="none" poster="assets/demos/exdex.webp" aria-hidden="true"></video>
+            <span class="zoom"><svg class="icon expand" aria-hidden="true"><use href="#i-expand"/></svg></span>
+          </a>
+          <div class="details">
+            <div class="venue review">ICRA 2027 · <span class="en" lang="en">Under review</span><span class="zh" lang="zh-CN">在审</span></div>
+            <h3 id="exdex-title" lang="en"><a href="https://arxiv.org/abs/2503.23120">Dexterous Non-Prehensile Manipulation for Ungraspable Object via Extrinsic Dexterity</a></h3>
+            <p class="authors" lang="en"><strong>Yuhan Wang</strong>, Yu Li, Ruochong Li, Yaodong Yang, Yuanpei Chen</p>
+            <p class="summary"><span class="en" lang="en">ExDex teaches a robotic hand to use walls and table edges to pick up flat objects.</span><span class="zh" lang="zh-CN">ExDex 让灵巧手借助墙面或桌沿，拿起难以直接抓取的物体。</span></p>
+            <div class="resources">
+              <a href="https://arxiv.org/abs/2503.23120"><svg class="icon paper" aria-hidden="true"><use href="#i-paper"/></svg><span class="en" lang="en">Paper</span><span class="zh" lang="zh-CN">论文</span></a>
+              <a href="https://tangty11.github.io/ExDex-Website/"><svg class="icon project" aria-hidden="true"><use href="#i-project"/></svg><span class="en" lang="en">Project</span><span class="zh" lang="zh-CN">项目</span></a>
+              <a href="https://github.com/tangty11/ExDex"><svg class="icon github" aria-hidden="true"><use href="#i-github"/></svg><span class="en" lang="en">Code</span><span class="zh" lang="zh-CN">代码</span></a>
+            </div>
+            <template><span class="en" lang="en">A robotic hand tips a box against a wall to grasp it. Shown at 8× speed.</span><span class="zh" lang="zh-CN">灵巧手借助墙面翻起盒子，再将其抓起。视频以 8 倍速播放。</span></template>
+          </div>
+        </article>
+
+        <article id="robofft" aria-labelledby="robofft-title">
+          <a class="preview" href="assets/demos/robofft.mp4" aria-haspopup="dialog" data-name="RoboFFT">
+            <span class="sr-only"><span class="en" lang="en">Watch the RoboFFT demo</span><span class="zh" lang="zh-CN">查看 RoboFFT 演示</span></span>
+            <video muted loop playsinline preload="none" poster="assets/demos/robofft.webp" aria-hidden="true"></video>
+            <span class="zoom"><svg class="icon expand" aria-hidden="true"><use href="#i-expand"/></svg></span>
+          </a>
+          <div class="details">
+            <div class="venue">CoRL 2026</div>
+            <h3 id="robofft-title" lang="en"><a href="https://arxiv.org/abs/2609.32236">RoboFFT: Finetuning Generative Robot Policy via Online Reinforcement Learning with Forward Process</a></h3>
+            <p class="authors" lang="en">Yu Li<sup>*</sup>, Shenghe Hu<sup>*</sup>, <strong>Yuhan Wang</strong>, Yaoxiang Pu, Haotong Zhang, Yuanpei Chen, Yaodong Yang</p>
+            <p class="summary"><span class="en" lang="en">RoboFFT fine-tunes generative policies by adding noise to actions a robot takes during practice.</span><span class="zh" lang="zh-CN">RoboFFT 利用前向加噪过程，让机器人通过在线交互和强化学习微调生成式策略。</span></p>
+            <div class="resources">
+              <a href="https://arxiv.org/abs/2609.32236"><svg class="icon paper" aria-hidden="true"><use href="#i-paper"/></svg><span class="en" lang="en">Paper</span><span class="zh" lang="zh-CN">论文</span></a>
+              <a href="https://student-of-holmes.github.io/RoboFFT/"><svg class="icon project" aria-hidden="true"><use href="#i-project"/></svg><span class="en" lang="en">Project</span><span class="zh" lang="zh-CN">项目</span></a>
+              <a href="https://github.com/shshsunny/RoboFFT"><svg class="icon github" aria-hidden="true"><use href="#i-github"/></svg><span class="en" lang="en">Code</span><span class="zh" lang="zh-CN">代码</span></a>
+            </div>
+            <template><span class="en" lang="en">A gripper lifts and tilts a cup to pour its contents into a bowl.</span><span class="zh" lang="zh-CN">机械夹爪拿起杯子，将杯内物体倒入碗中。</span></template>
+          </div>
+        </article>
+
+        <article id="autoserl" aria-labelledby="autoserl-title">
+          <a class="preview" href="assets/demos/autoserl.mp4" aria-haspopup="dialog" data-name="AutoSERL">
+            <span class="sr-only"><span class="en" lang="en">Watch the AutoSERL demo</span><span class="zh" lang="zh-CN">查看 AutoSERL 演示</span></span>
+            <video muted loop playsinline preload="none" poster="assets/demos/autoserl.webp" aria-hidden="true"></video>
+            <span class="zoom"><svg class="icon expand" aria-hidden="true"><use href="#i-expand"/></svg></span>
+          </a>
+          <div class="details">
+            <div class="venue">ECCV 2026</div>
+            <h3 id="autoserl-title" lang="en"><a href="https://arxiv.org/abs/2607.01651">One Demonstration Is Enough for Real-World Robotic Reinforcement Learning</a></h3>
+            <p class="authors" lang="en">Yuwan Liu<sup>*</sup>, Hongze Yu<sup>*</sup>, Song Liu, <strong>Yuhan Wang</strong>, Junge Zhang, Yaodong Yang, Yuanpei Chen, Ceyao Zhang</p>
+            <p class="summary"><span class="en" lang="en">AutoSERL uses a single demonstration to guide a robot as it practices a task and recovers from mistakes.</span><span class="zh" lang="zh-CN">AutoSERL 只需一次示范，就能在真机训练中引导机器人探索并从失误中恢复。</span></p>
+            <div class="resources">
+              <a href="https://arxiv.org/abs/2607.01651"><svg class="icon paper" aria-hidden="true"><use href="#i-paper"/></svg><span class="en" lang="en">Paper</span><span class="zh" lang="zh-CN">论文</span></a>
+              <a href="https://autoserl.github.io/"><svg class="icon project" aria-hidden="true"><use href="#i-project"/></svg><span class="en" lang="en">Project</span><span class="zh" lang="zh-CN">项目</span></a>
+              <a href="https://github.com/autoserl/AutoSERL"><svg class="icon github" aria-hidden="true"><use href="#i-github"/></svg><span class="en" lang="en">Code</span><span class="zh" lang="zh-CN">代码</span></a>
+              <a href="https://eccv.ecva.net/virtual/2026/poster/5855"><svg class="icon video" aria-hidden="true"><use href="#i-video"/></svg><span class="en" lang="en">ECCV talk</span><span class="zh" lang="zh-CN">ECCV 报告</span></a>
+            </div>
+            <template><span class="en" lang="en">Six real-world tasks, shown as sequences of stills from Figure 3 of the paper.</span><span class="zh" lang="zh-CN">六项真机操作任务，按顺序展示论文图 3 中的实验帧。</span></template>
+          </div>
+        </article>
+
+        <article id="safelab" aria-labelledby="safelab-title">
+          <a class="preview" href="assets/demos/safelab.mp4" aria-haspopup="dialog" data-name="SafeLab">
+            <span class="sr-only"><span class="en" lang="en">Watch the SafeLab demo</span><span class="zh" lang="zh-CN">查看 SafeLab 演示</span></span>
+            <video muted loop playsinline preload="none" poster="assets/demos/safelab.webp" aria-hidden="true"></video>
+            <span class="zoom"><svg class="icon expand" aria-hidden="true"><use href="#i-expand"/></svg></span>
+          </a>
+          <div class="details">
+            <div class="venue">ICML 2026</div>
+            <h3 id="safelab-title" lang="en"><a href="https://proceedings.mlr.press/v306/bai26e.html">SafeLab: An Interactive High-Fidelity Benchmark for Embodied Safety in Scientific Robotics</a></h3>
+            <p class="authors" lang="en">Fengshuo Bai<sup>*</sup>, Yufeng Li<sup>*</sup>, Ruihai Wu<sup>*</sup>, Peishuo Wang, <strong>Yuhan Wang</strong>, Bernie Hao Zhu, Yuanfei Wang, Tawei Chou, Jing Gao, Runchuan Zhu, Ying Wen, Yaodong Yang, Yuanpei Chen</p>
+            <p class="summary"><span class="en" lang="en">SafeLab tests whether robots complete laboratory tasks safely, catching spills and collisions along the way.</span><span class="zh" lang="zh-CN">SafeLab 跟踪机器人在实验室中的整个操作过程，检查完成任务时是否发生液体洒出、碰撞等安全问题。</span></p>
+            <div class="resources">
+              <a href="https://proceedings.mlr.press/v306/bai26e.html"><svg class="icon paper" aria-hidden="true"><use href="#i-paper"/></svg><span class="en" lang="en">Paper</span><span class="zh" lang="zh-CN">论文</span></a>
+              <a href="https://changwinde.github.io/SafeLab/"><svg class="icon project" aria-hidden="true"><use href="#i-project"/></svg><span class="en" lang="en">Project</span><span class="zh" lang="zh-CN">项目</span></a>
+              <a href="https://changwinde.github.io/SafeLab/assets/docs/safelab_poster_final.pdf"><svg class="icon paper" aria-hidden="true"><use href="#i-paper"/></svg><span class="en" lang="en">Poster</span><span class="zh" lang="zh-CN">海报</span></a>
+            </div>
+            <template><span class="en" lang="en">A simulated laboratory with robotic arms, glassware and measuring instruments.</span><span class="zh" lang="zh-CN">SafeLab 仿真实验室中的机械臂、玻璃器皿和测量仪器。</span></template>
+          </div>
+        </article>
+        <p class="note"><sup>*</sup> <span class="en" lang="en">Equal contribution</span><span class="zh" lang="zh-CN">共同第一作者</span></p>
+      </section>
+
+      <section id="experience" aria-labelledby="exp-title">
+        <div class="section-head">
+          <h2 id="exp-title"><span class="en" lang="en">Experience</span><span class="zh" lang="zh-CN">个人经历</span></h2>
+          <span class="rule"></span>
+        </div>
+        <ol class="timeline">
+          <li>
+            <div class="dates"><span class="en" lang="en">2026 – Present</span><span class="zh" lang="zh-CN">2026 至今</span></div>
+            <div><h3><span class="en" lang="en">Shanghai Jiao Tong University</span><span class="zh" lang="zh-CN">上海交通大学</span></h3><p><span class="en" lang="en">PhD student, School of Artificial Intelligence</span><span class="zh" lang="zh-CN">人工智能学院，博士研究生</span></p></div>
+          </li>
+          <li>
+            <div class="dates">2024 – 2025</div>
+            <div><h3><span class="en" lang="en">Peking University</span><span class="zh" lang="zh-CN">北京大学</span></h3><p><span class="en" lang="en">Visiting student, PKU–PsiBot Joint Lab, advised by <a href="https://yangyaodong.com/">Prof. Yaodong Yang</a></span><span class="zh" lang="zh-CN">北大与灵初智能具身灵巧操作联合实验室，访问学生，导师为<a href="https://yangyaodong.com/">杨耀东教授</a></span></p></div>
+          </li>
+          <li>
+            <div class="dates">2022 – 2026</div>
+            <div><h3><span class="en" lang="en">Xi’an Jiaotong University</span><span class="zh" lang="zh-CN">西安交通大学</span></h3><p><span class="en" lang="en">B.S. in Artificial Intelligence, Qian Xuesen Honors College</span><span class="zh" lang="zh-CN">钱学森学院，人工智能试验班，本科</span></p></div>
+          </li>
+          <li>
+            <div class="dates">2020 – 2022</div>
+            <div><h3><span class="en" lang="en">Xi’an Jiaotong University</span><span class="zh" lang="zh-CN">西安交通大学</span></h3><p><span class="en" lang="en">Young Gifted Program</span><span class="zh" lang="zh-CN">少年班</span></p></div>
+          </li>
+        </ol>
+        <div class="personal">
+          <h3><span class="en" lang="en">Beyond the lab</span><span class="zh" lang="zh-CN">科研之外</span></h3>
+          <p class="en">I’ve competed in RoboCon, RoboMaster, RoboCup and the MATE ROV Competition. Away from robots, I like playing table tennis and drawing.</p>
+          <p class="zh" lang="zh-CN">我参加过 RoboCon、RoboMaster、RoboCup 和 MATE ROV 水下机器人比赛。平时喜欢打乒乓球和画画。</p>
+        </div>
+      </section>
     </div>
+  </main>
 
+  <footer class="wrap">
+    <span>© <span id="year">2026</span> Yuhan Wang</span>
+    <img src="assets/blossom.svg" alt="" width="24" height="24">
+    <a href="#about"><span class="en" lang="en">Back to top</span><span class="zh" lang="zh-CN">回到顶部</span><svg class="icon up" aria-hidden="true"><use href="#i-up"/></svg></a>
+  </footer>
+  <dialog aria-labelledby="demo-title" aria-describedby="demo-caption">
+    <div class="demo-heading">
+      <h3 id="demo-title"></h3>
+      <button id="close" type="button" autofocus><svg class="icon close" aria-hidden="true"><use href="#i-close"/></svg><span class="sr-only"><span class="en" lang="en">Close</span><span class="zh" lang="zh-CN">关闭</span></span></button>
+    </div>
+    <video controls muted playsinline loop></video>
+    <p id="demo-caption"></p>
+  </dialog>
 </body>
-
 </html>
