@@ -4,7 +4,7 @@ const theme = pick('#theme')
 const language = pick('#language')
 const motion = pick('#motion')
 const viewer = pick('dialog')
-const player = viewer.querySelector('video')
+const players = viewer.querySelector('.demo-videos')
 const previews = [...document.querySelectorAll('.preview')]
 const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)')
 const finePointer = matchMedia('(hover: hover) and (pointer: fine)')
@@ -44,17 +44,19 @@ addEventListener('scroll', highlightSection, { passive: true })
 addEventListener('resize', highlightSection)
 highlightSection()
 
-// A poster and an ordinary MP4 link are available without JavaScript.
+// Every video has its own MP4 link and loop, even when two rows share one preview.
 const visible = new Set()
-function syncPreview(link) {
-  const video = link.querySelector('video')
-  if (!visible.has(link) || root.classList.contains('paused') || document.hidden || viewer.open) {
-    video.pause()
-    return
+function syncPreview(preview) {
+  const canPlay = visible.has(preview) && !root.classList.contains('paused') && !document.hidden && !viewer.open
+  for (const video of preview.querySelectorAll('video')) {
+    if (!canPlay) {
+      video.pause()
+      continue
+    }
+    if (!video.hasAttribute('src')) video.src = video.closest('a').href
+    video.muted = true
+    video.play().catch(() => {}) // Browsers can restrict autoplay in low-power mode.
   }
-  if (!video.hasAttribute('src')) video.src = link.href
-  video.muted = true
-  video.play().catch(() => {}) // Browsers can restrict autoplay in low-power mode.
 }
 function syncAll() {
   previews.forEach(syncPreview)
@@ -90,20 +92,28 @@ if ('IntersectionObserver' in window) {
   syncAll()
 }
 
-previews.forEach(link => {
-  link.addEventListener('click', event => {
+previews.forEach(preview => {
+  preview.addEventListener('click', event => {
     if (!viewer.showModal || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return
     event.preventDefault()
-    pick('#demo-title').textContent = link.dataset.name
-    const caption = link.closest('article').querySelector('template').content.cloneNode(true)
+    pick('#demo-title').textContent = preview.dataset.name
+    const caption = preview.closest('article').querySelector('template').content.cloneNode(true)
     pick('#demo-caption').replaceChildren(caption)
-    player.poster = link.querySelector('video').poster
-    player.src = link.href
-    player.setAttribute('aria-label', link.dataset.name)
+    const clips = preview.querySelectorAll('video')
+    players.classList.toggle('paired', clips.length > 1)
+    for (const clip of clips) {
+      const link = clip.closest('a')
+      const player = document.createElement('video')
+      player.controls = player.muted = player.playsInline = player.loop = true
+      player.poster = clip.poster
+      player.src = link.href
+      player.setAttribute('aria-label', link.querySelector('.sr-only').innerText.trim())
+      players.append(player)
+    }
     viewer.showModal()
     syncAll()
     clearPetals()
-    player.play().catch(() => {})
+    for (const player of players.children) player.play().catch(() => {})
   })
 })
 pick('#close').addEventListener('click', () => viewer.close())
@@ -111,9 +121,12 @@ viewer.addEventListener('click', event => {
   if (event.target === viewer) viewer.close()
 })
 viewer.addEventListener('close', () => {
-  player.pause()
-  player.removeAttribute('src')
-  player.load()
+  for (const player of players.children) {
+    player.pause()
+    player.removeAttribute('src')
+    player.load()
+  }
+  players.replaceChildren()
   syncAll()
 })
 

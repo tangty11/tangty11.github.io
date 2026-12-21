@@ -258,7 +258,7 @@ article + article { border-top: 1px solid var(--line) }
   display: block;
   position: relative;
   border-radius: 14px;
-  aspect-ratio: 16/9.5;
+  aspect-ratio: 16/9;
   overflow: hidden;
   background: var(--media);
   isolation: isolate;
@@ -271,12 +271,15 @@ article + article { border-top: 1px solid var(--line) }
   box-shadow: inset 0 0 0 1px #112f2315;
   pointer-events: none;
 }
-.preview video { width: 100%; height: 100%; object-fit: cover }
-#exdex .preview { aspect-ratio: 4/3 }
-#exdex video { object-fit: contain }
+.preview video { width: 100%; height: 100%; object-fit: contain }
+.preview.paired { aspect-ratio: 4/3 }
+.paired > a { display: block; height: 50% }
+.paired > a:focus-visible { outline-offset: -3px }
 #exdex .zoom { top: 10px; bottom: auto }
-#autoserl .preview { aspect-ratio: 416/197 }
+#autoserl .preview { aspect-ratio: 1497/860 }
+#autoserl .zoom { inset: 10px auto auto 10px }
 .zoom {
+  pointer-events: none;
   display: grid;
   place-items: center;
   width: 30px;
@@ -358,7 +361,9 @@ dialog::backdrop { background: rgb(12 21 19 / 76%); backdrop-filter: blur(5px) }
 .demo-heading { justify-content: space-between; padding: 11px 16px 11px 24px }
 #close { width: 38px; height: 38px; border-radius: 50% }
 #close:hover { background: var(--blush) }
-dialog video { width: 100%; max-height: 65vh; background: #101513 }
+.demo-videos { background: #101513 }
+.demo-videos video { width: 100%; max-height: 65vh; object-fit: contain }
+.demo-videos.paired video { aspect-ratio: 8/3; max-height: 32.5vh }
 #demo-caption { padding: 16px 24px; font-size: 15px }
 
 /* Small screens */
@@ -429,7 +434,6 @@ dialog video { width: 100%; max-height: 65vh; background: #101513 }
   #motion { font-size: 12.5px }
   #motion > span { gap: 3px }
   article { display: flex; flex-direction: column; align-items: stretch; padding-block: 25px; gap: 18px }
-  .preview { aspect-ratio: 16/9 }
   .venue { margin-bottom: 8px }
   .resources { gap: 0 17px }
   .resources a { font-size: 14px; gap: 5px; min-height: 36px }

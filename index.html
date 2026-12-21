@@ -20,8 +20,8 @@
       if (localStorage.getItem('yuhan-theme') === 'dark') document.documentElement.dataset.theme = 'dark'
     } catch {}
   </script>
-  <link rel="stylesheet" href="assets/site.css?v=2">
-  <script src="assets/site.js" defer></script>
+  <link rel="stylesheet" href="assets/site.css?v=3">
+  <script src="assets/site.js?v=3" defer></script>
   <script src="assets/analytics.js" defer></script>
 </head>
 <body>
@@ -95,11 +95,17 @@
         </div>
 
         <article id="exdex" aria-labelledby="exdex-title">
-          <a class="preview" href="assets/demos/exdex.mp4?v=grid" aria-haspopup="dialog" data-name="ExDex">
-            <span class="sr-only"><span class="en" lang="en">Watch the ExDex demo</span><span class="zh" lang="zh-CN">查看 ExDex 演示</span></span>
-            <video muted loop playsinline preload="none" poster="assets/demos/exdex.webp?v=grid" aria-hidden="true"></video>
+          <div class="preview paired" data-name="ExDex">
+            <a href="assets/demos/exdex-sim.mp4" aria-haspopup="dialog">
+              <span class="sr-only"><span class="en" lang="en">ExDex simulated grasps</span><span class="zh" lang="zh-CN">ExDex 仿真抓取</span></span>
+              <video muted loop playsinline preload="none" poster="assets/demos/exdex-sim.webp" aria-hidden="true"></video>
+            </a>
+            <a href="assets/demos/exdex-real.mp4" aria-haspopup="dialog">
+              <span class="sr-only"><span class="en" lang="en">ExDex real robot grasps</span><span class="zh" lang="zh-CN">ExDex 真机抓取</span></span>
+              <video muted loop playsinline preload="none" poster="assets/demos/exdex-real.webp" aria-hidden="true"></video>
+            </a>
             <span class="zoom"><svg class="icon expand" aria-hidden="true"><use href="#i-expand"/></svg></span>
-          </a>
+          </div>
           <div class="details">
             <div class="venue review">ICRA 2027 · <span class="en" lang="en">Under review</span><span class="zh" lang="zh-CN">在审</span></div>
             <h3 id="exdex-title" lang="en"><a href="https://arxiv.org/abs/2503.23120">Dexterous Non-Prehensile Manipulation for Ungraspable Object via Extrinsic Dexterity</a></h3>
@@ -110,7 +116,7 @@
               <a href="https://tangty11.github.io/ExDex-Website/"><svg class="icon project" aria-hidden="true"><use href="#i-project"/></svg><span class="en" lang="en">Project</span><span class="zh" lang="zh-CN">项目</span></a>
               <a href="https://github.com/tangty11/ExDex"><svg class="icon github" aria-hidden="true"><use href="#i-github"/></svg><span class="en" lang="en">Code</span><span class="zh" lang="zh-CN">代码</span></a>
             </div>
-            <template><span class="en" lang="en">The top row shows two simulated grasps. The bottom row shows two grasps on the real robot.</span><span class="zh" lang="zh-CN">上排为仿真抓取，下排为真机抓取。</span></template>
+            <template><span class="en" lang="en">Simulated grasps (top) and real robot grasps (bottom) loop independently at their original speeds.</span><span class="zh" lang="zh-CN">上排为仿真抓取，下排为真机抓取。两排按各自原片的速度独立循环。</span></template>
           </div>
         </article>
 
@@ -135,9 +141,9 @@
         </article>
 
         <article id="autoserl" aria-labelledby="autoserl-title">
-          <a class="preview" href="assets/demos/autoserl.mp4" aria-haspopup="dialog" data-name="AutoSERL">
+          <a class="preview" href="assets/demos/autoserl.mp4?v=original" aria-haspopup="dialog" data-name="AutoSERL">
             <span class="sr-only"><span class="en" lang="en">Watch the AutoSERL demo</span><span class="zh" lang="zh-CN">查看 AutoSERL 演示</span></span>
-            <video muted loop playsinline preload="none" poster="assets/demos/autoserl.webp" aria-hidden="true"></video>
+            <video muted loop playsinline preload="none" poster="assets/demos/autoserl.webp?v=original" aria-hidden="true"></video>
             <span class="zoom"><svg class="icon expand" aria-hidden="true"><use href="#i-expand"/></svg></span>
           </a>
           <div class="details">
@@ -150,7 +156,7 @@
               <a href="https://autoserl.github.io/"><svg class="icon project" aria-hidden="true"><use href="#i-project"/></svg><span class="en" lang="en">Project</span><span class="zh" lang="zh-CN">项目</span></a>
               <a href="https://github.com/autoserl/AutoSERL"><svg class="icon github" aria-hidden="true"><use href="#i-github"/></svg><span class="en" lang="en">Code</span><span class="zh" lang="zh-CN">代码</span></a>
             </div>
-            <template><span class="en" lang="en">Six real-world tasks, shown as sequences of stills from Figure 3 of the paper.</span><span class="zh" lang="zh-CN">六项真机操作任务，按顺序展示论文图 3 中的实验帧。</span></template>
+            <template><span class="en" lang="en">The top row shows USB and plug insertion. The bottom row shows the robot hanging a spoon and a clothes hanger. All four 5× labels are part of the original video.</span><span class="zh" lang="zh-CN">上排为插入 USB 接头和电源插头，下排为挂勺子和衣架。四个画面中的 5× 标注来自原视频，网页按原片速度播放。</span></template>
           </div>
         </article>
 
@@ -213,7 +219,7 @@
       <h3 id="demo-title"></h3>
       <button id="close" type="button" autofocus><svg class="icon close" aria-hidden="true"><use href="#i-close"/></svg><span class="sr-only"><span class="en" lang="en">Close</span><span class="zh" lang="zh-CN">关闭</span></span></button>
     </div>
-    <video controls muted playsinline loop></video>
+    <div class="demo-videos"></div>
     <p id="demo-caption"></p>
   </dialog>
 </body>
