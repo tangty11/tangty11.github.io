@@ -20,7 +20,7 @@
       if (localStorage.getItem('yuhan-theme') === 'dark') document.documentElement.dataset.theme = 'dark'
     } catch {}
   </script>
-  <link rel="stylesheet" href="assets/site.css">
+  <link rel="stylesheet" href="assets/site.css?v=2">
   <script src="assets/site.js" defer></script>
   <script src="assets/analytics.js" defer></script>
 </head>
@@ -37,7 +37,6 @@
       <symbol id="i-expand" viewBox="0 0 24 24"><path d="M9 4H4v5m11-5h5v5M9 20H4v-5m11 5h5v-5"/></symbol>
       <symbol id="i-paper" viewBox="0 0 24 24"><path d="M14 2.5H6a1.5 1.5 0 0 0-1.5 1.5v16A1.5 1.5 0 0 0 6 21.5h12a1.5 1.5 0 0 0 1.5-1.5V8L14 2.5Z"/><path d="M13.5 3v5.5H19M8.5 13h7m-7 4H14"/></symbol>
       <symbol id="i-project" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.6"/><ellipse cx="12" cy="12" rx="4.3" ry="9.6"/><path d="M2.6 12h18.8"/></symbol>
-      <symbol id="i-video" viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="4"/><path d="m10 9 5 3-5 3Z" fill="currentColor"/></symbol>
       <symbol id="i-up" viewBox="0 0 24 24"><path d="M12 20V4m-7 7 7-7 7 7"/></symbol>
       <symbol id="i-close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
       <symbol id="i-translate" viewBox="0 0 24 24"><path d="M3 5h12M9 3v2m3 0c-1 6-4.2 10-9 12m3-9c1 3 2.8 5.2 5.3 7M12 21l5-12 5 12m-8-4h6"/></symbol>
@@ -96,22 +95,22 @@
         </div>
 
         <article id="exdex" aria-labelledby="exdex-title">
-          <a class="preview" href="assets/demos/exdex.mp4" aria-haspopup="dialog" data-name="ExDex">
+          <a class="preview" href="assets/demos/exdex.mp4?v=grid" aria-haspopup="dialog" data-name="ExDex">
             <span class="sr-only"><span class="en" lang="en">Watch the ExDex demo</span><span class="zh" lang="zh-CN">查看 ExDex 演示</span></span>
-            <video muted loop playsinline preload="none" poster="assets/demos/exdex.webp" aria-hidden="true"></video>
+            <video muted loop playsinline preload="none" poster="assets/demos/exdex.webp?v=grid" aria-hidden="true"></video>
             <span class="zoom"><svg class="icon expand" aria-hidden="true"><use href="#i-expand"/></svg></span>
           </a>
           <div class="details">
             <div class="venue review">ICRA 2027 · <span class="en" lang="en">Under review</span><span class="zh" lang="zh-CN">在审</span></div>
             <h3 id="exdex-title" lang="en"><a href="https://arxiv.org/abs/2503.23120">Dexterous Non-Prehensile Manipulation for Ungraspable Object via Extrinsic Dexterity</a></h3>
-            <p class="authors" lang="en"><strong>Yuhan Wang</strong>, Yu Li, Ruochong Li, Yaodong Yang, Yuanpei Chen</p>
+            <p class="authors" lang="en"><span class="self">Yuhan Wang</span>, Yu Li, Ruochong Li, Yaodong Yang, Yuanpei Chen</p>
             <p class="summary"><span class="en" lang="en">ExDex teaches a robotic hand to use walls and table edges to pick up flat objects.</span><span class="zh" lang="zh-CN">ExDex 让灵巧手借助墙面或桌沿，拿起难以直接抓取的物体。</span></p>
             <div class="resources">
               <a href="https://arxiv.org/abs/2503.23120"><svg class="icon paper" aria-hidden="true"><use href="#i-paper"/></svg><span class="en" lang="en">Paper</span><span class="zh" lang="zh-CN">论文</span></a>
               <a href="https://tangty11.github.io/ExDex-Website/"><svg class="icon project" aria-hidden="true"><use href="#i-project"/></svg><span class="en" lang="en">Project</span><span class="zh" lang="zh-CN">项目</span></a>
               <a href="https://github.com/tangty11/ExDex"><svg class="icon github" aria-hidden="true"><use href="#i-github"/></svg><span class="en" lang="en">Code</span><span class="zh" lang="zh-CN">代码</span></a>
             </div>
-            <template><span class="en" lang="en">A robotic hand tips a box against a wall to grasp it. Shown at 8× speed.</span><span class="zh" lang="zh-CN">灵巧手借助墙面翻起盒子，再将其抓起。视频以 8 倍速播放。</span></template>
+            <template><span class="en" lang="en">The top row shows two simulated grasps. The bottom row shows two grasps on the real robot.</span><span class="zh" lang="zh-CN">上排为仿真抓取，下排为真机抓取。</span></template>
           </div>
         </article>
 
@@ -124,7 +123,7 @@
           <div class="details">
             <div class="venue">CoRL 2026</div>
             <h3 id="robofft-title" lang="en"><a href="https://arxiv.org/abs/2609.32236">RoboFFT: Finetuning Generative Robot Policy via Online Reinforcement Learning with Forward Process</a></h3>
-            <p class="authors" lang="en">Yu Li<sup>*</sup>, Shenghe Hu<sup>*</sup>, <strong>Yuhan Wang</strong>, Yaoxiang Pu, Haotong Zhang, Yuanpei Chen, Yaodong Yang</p>
+            <p class="authors" lang="en">Yu Li<sup>*</sup>, Shenghe Hu<sup>*</sup>, <span class="self">Yuhan Wang</span>, Yaoxiang Pu, Haotong Zhang, Yuanpei Chen, Yaodong Yang</p>
             <p class="summary"><span class="en" lang="en">RoboFFT fine-tunes generative policies by adding noise to actions a robot takes during practice.</span><span class="zh" lang="zh-CN">RoboFFT 利用前向加噪过程，让机器人通过在线交互和强化学习微调生成式策略。</span></p>
             <div class="resources">
               <a href="https://arxiv.org/abs/2609.32236"><svg class="icon paper" aria-hidden="true"><use href="#i-paper"/></svg><span class="en" lang="en">Paper</span><span class="zh" lang="zh-CN">论文</span></a>
@@ -144,13 +143,12 @@
           <div class="details">
             <div class="venue">ECCV 2026</div>
             <h3 id="autoserl-title" lang="en"><a href="https://arxiv.org/abs/2607.01651">One Demonstration Is Enough for Real-World Robotic Reinforcement Learning</a></h3>
-            <p class="authors" lang="en">Yuwan Liu<sup>*</sup>, Hongze Yu<sup>*</sup>, Song Liu, <strong>Yuhan Wang</strong>, Junge Zhang, Yaodong Yang, Yuanpei Chen, Ceyao Zhang</p>
+            <p class="authors" lang="en">Yuwan Liu<sup>*</sup>, Hongze Yu<sup>*</sup>, Song Liu, <span class="self">Yuhan Wang</span>, Junge Zhang, Yaodong Yang, Yuanpei Chen, Ceyao Zhang</p>
             <p class="summary"><span class="en" lang="en">AutoSERL uses a single demonstration to guide a robot as it practices a task and recovers from mistakes.</span><span class="zh" lang="zh-CN">AutoSERL 只需一次示范，就能在真机训练中引导机器人探索并从失误中恢复。</span></p>
             <div class="resources">
               <a href="https://arxiv.org/abs/2607.01651"><svg class="icon paper" aria-hidden="true"><use href="#i-paper"/></svg><span class="en" lang="en">Paper</span><span class="zh" lang="zh-CN">论文</span></a>
               <a href="https://autoserl.github.io/"><svg class="icon project" aria-hidden="true"><use href="#i-project"/></svg><span class="en" lang="en">Project</span><span class="zh" lang="zh-CN">项目</span></a>
               <a href="https://github.com/autoserl/AutoSERL"><svg class="icon github" aria-hidden="true"><use href="#i-github"/></svg><span class="en" lang="en">Code</span><span class="zh" lang="zh-CN">代码</span></a>
-              <a href="https://eccv.ecva.net/virtual/2026/poster/5855"><svg class="icon video" aria-hidden="true"><use href="#i-video"/></svg><span class="en" lang="en">ECCV talk</span><span class="zh" lang="zh-CN">ECCV 报告</span></a>
             </div>
             <template><span class="en" lang="en">Six real-world tasks, shown as sequences of stills from Figure 3 of the paper.</span><span class="zh" lang="zh-CN">六项真机操作任务，按顺序展示论文图 3 中的实验帧。</span></template>
           </div>
@@ -165,12 +163,11 @@
           <div class="details">
             <div class="venue">ICML 2026</div>
             <h3 id="safelab-title" lang="en"><a href="https://proceedings.mlr.press/v306/bai26e.html">SafeLab: An Interactive High-Fidelity Benchmark for Embodied Safety in Scientific Robotics</a></h3>
-            <p class="authors" lang="en">Fengshuo Bai<sup>*</sup>, Yufeng Li<sup>*</sup>, Ruihai Wu<sup>*</sup>, Peishuo Wang, <strong>Yuhan Wang</strong>, Bernie Hao Zhu, Yuanfei Wang, Tawei Chou, Jing Gao, Runchuan Zhu, Ying Wen, Yaodong Yang, Yuanpei Chen</p>
+            <p class="authors" lang="en">Fengshuo Bai<sup>*</sup>, Yufeng Li<sup>*</sup>, Ruihai Wu<sup>*</sup>, Peishuo Wang, <span class="self">Yuhan Wang</span>, Bernie Hao Zhu, Yuanfei Wang, Tawei Chou, Jing Gao, Runchuan Zhu, Ying Wen, Yaodong Yang, Yuanpei Chen</p>
             <p class="summary"><span class="en" lang="en">SafeLab tests whether robots complete laboratory tasks safely, catching spills and collisions along the way.</span><span class="zh" lang="zh-CN">SafeLab 跟踪机器人在实验室中的整个操作过程，检查完成任务时是否发生液体洒出、碰撞等安全问题。</span></p>
             <div class="resources">
               <a href="https://proceedings.mlr.press/v306/bai26e.html"><svg class="icon paper" aria-hidden="true"><use href="#i-paper"/></svg><span class="en" lang="en">Paper</span><span class="zh" lang="zh-CN">论文</span></a>
               <a href="https://changwinde.github.io/SafeLab/"><svg class="icon project" aria-hidden="true"><use href="#i-project"/></svg><span class="en" lang="en">Project</span><span class="zh" lang="zh-CN">项目</span></a>
-              <a href="https://changwinde.github.io/SafeLab/assets/docs/safelab_poster_final.pdf"><svg class="icon paper" aria-hidden="true"><use href="#i-paper"/></svg><span class="en" lang="en">Poster</span><span class="zh" lang="zh-CN">海报</span></a>
             </div>
             <template><span class="en" lang="en">A simulated laboratory with robotic arms, glassware and measuring instruments.</span><span class="zh" lang="zh-CN">SafeLab 仿真实验室中的机械臂、玻璃器皿和测量仪器。</span></template>
           </div>
@@ -187,10 +184,6 @@
           <li>
             <div class="dates"><span class="en" lang="en">2026 – Present</span><span class="zh" lang="zh-CN">2026 至今</span></div>
             <div><h3><span class="en" lang="en">Shanghai Jiao Tong University</span><span class="zh" lang="zh-CN">上海交通大学</span></h3><p><span class="en" lang="en">PhD student, School of Artificial Intelligence</span><span class="zh" lang="zh-CN">人工智能学院，博士研究生</span></p></div>
-          </li>
-          <li>
-            <div class="dates">2024 – 2025</div>
-            <div><h3><span class="en" lang="en">Peking University</span><span class="zh" lang="zh-CN">北京大学</span></h3><p><span class="en" lang="en">Visiting student, PKU–PsiBot Joint Lab, advised by <a href="https://yangyaodong.com/">Prof. Yaodong Yang</a></span><span class="zh" lang="zh-CN">北大与灵初智能具身灵巧操作联合实验室，访问学生，导师为<a href="https://yangyaodong.com/">杨耀东教授</a></span></p></div>
           </li>
           <li>
             <div class="dates">2022 – 2026</div>

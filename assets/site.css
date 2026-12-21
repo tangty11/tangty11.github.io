@@ -173,9 +173,9 @@ h1 {
 }
 .bio p { font-size: 18px; line-height: 1.64; letter-spacing: -.007em; text-wrap: pretty }
 .bio p + p { margin-top: 13px }
-.bio a, .timeline a { font-weight: 630 }
-.bio p a, .timeline a { text-decoration: underline; text-underline-offset: .22em; text-decoration-color: color-mix(in srgb, currentColor 26%, transparent) }
-.bio p a:hover, .timeline a:hover { text-decoration-color: currentColor }
+.bio a { font-weight: 630 }
+.bio p a { text-decoration: underline; text-underline-offset: .22em; text-decoration-color: color-mix(in srgb, currentColor 26%, transparent) }
+.bio p a:hover { text-decoration-color: currentColor }
 .bio strong { font-weight: 630 }
 .contact { gap: 27px; margin-top: 21px }
 .contact a { gap: 8px; padding-block: 6px; font-size: 15.5px }
@@ -272,7 +272,9 @@ article + article { border-top: 1px solid var(--line) }
   pointer-events: none;
 }
 .preview video { width: 100%; height: 100%; object-fit: cover }
-#exdex video { object-position: center 51% }
+#exdex .preview { aspect-ratio: 4/3 }
+#exdex video { object-fit: contain }
+#exdex .zoom { top: 10px; bottom: auto }
 #autoserl .preview { aspect-ratio: 416/197 }
 .zoom {
   display: grid;
@@ -304,7 +306,7 @@ h3 { font-size: 21px; line-height: 1.34; letter-spacing: -.019em; text-wrap: bal
 h3 a { color: inherit }
 .authors, .summary { font-size: 15px; margin-top: 7px; line-height: 1.55; text-wrap: pretty }
 .authors { color: var(--muted) }
-.authors strong { text-decoration: underline; text-decoration-color: var(--petal); text-underline-offset: 3px; white-space: nowrap }
+.authors .self { text-decoration: underline; text-decoration-color: var(--petal); text-underline-offset: 3px; white-space: nowrap }
 sup { vertical-align: .25em; font-size: .9em; line-height: 0; color: var(--rose) }
 .resources { flex-wrap: wrap; gap: 0 21px; color: var(--green); margin: 8px 0 -6px }
 .resources a { font-size: 14px; font-weight: 650; gap: 6px; padding-block: 5px }
@@ -457,7 +459,7 @@ html:lang(zh) h2, html:lang(zh) .personal h3 { font-family: var(--sans); font-we
 html:lang(zh) .personal h3 { font-size: 19px }
 html:lang(zh) h2::after { vertical-align: .05em; width: .8em; height: .8em }
 html:lang(zh) .bio p { line-height: 1.85 }
-.bio [lang="zh-CN"] a, .bio p a:last-child, .timeline a { white-space: nowrap }
+.bio [lang="zh-CN"] a, .bio p a:last-child { white-space: nowrap }
 h1 [lang="en"] { word-spacing: .04em }
 html:lang(zh) .summary { line-height: 1.75 }
 @media (prefers-reduced-motion: reduce) {
