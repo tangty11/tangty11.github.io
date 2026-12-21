@@ -1,7 +1,6 @@
 const root = document.documentElement
 const pick = selector => document.querySelector(selector)
 const theme = pick('#theme')
-const language = pick('#language')
 const motion = pick('#motion')
 const viewer = pick('dialog')
 const players = viewer.querySelector('.demo-videos')
@@ -18,11 +17,6 @@ pick('.tools').hidden = false
 theme.addEventListener('click', () => {
   root.dataset.theme = root.dataset.theme === 'dark' ? 'light' : 'dark'
   save('theme', root.dataset.theme)
-})
-language.addEventListener('click', () => {
-  root.lang = root.lang === 'en' ? 'zh-CN' : 'en'
-  save('language', root.lang)
-  highlightSection()
 })
 
 // Mark the section just below the sticky header, even on short pages.

@@ -2,7 +2,7 @@
 
 [![个人主页累计浏览量](https://abacus.jasoncameron.dev/get/tangty11.github.io/homepage/shield?text=Homepage%20views&bgcolor=356b58&style=flat)](https://abacus.jasoncameron.dev/get/tangty11.github.io/homepage)　[查看实时读数](https://abacus.jasoncameron.dev/get/tangty11.github.io/homepage)
 
-**个人主页浏览量**从新版上线起累计，刷新主页会再次计数。打开仓库或切换页面语言不会增加读数。徽章可能受 GitHub 图片缓存影响，点击可查看当前的 `value`。
+**个人主页浏览量**从新版上线起累计，刷新主页会再次计数。打开仓库不会增加读数。徽章可能受 GitHub 图片缓存影响，点击可查看当前的 `value`。
 
 <details>
 <summary>统计方式和素材来源</summary>
@@ -13,7 +13,7 @@
 
 - [ExDex](https://tangty11.github.io/ExDex-Website/) 选用作者提供的两张动图中各自下排的两个演示。上排仿真为 11.91 秒，下排真机为 11.63 秒。两排保留各自的帧时间并独立循环。
 - [RoboFFT](https://student-of-holmes.github.io/RoboFFT/) 使用完整的[实机倾倒演示](https://student-of-holmes.github.io/RoboFFT/static/real/pour_web.mp4)，由 30 降至 24 帧/秒。
-- [AutoSERL](https://autoserl.github.io/) 使用作者提供的四项真机实验视频，保留全部 282 帧及原音轨。四个画面中的 5× 标注来自源文件。
+- [AutoSERL](https://autoserl.github.io/) 使用作者提供的四项真机实验视频，已移除录屏叠加的系统提示。保留全部 282 帧、原始帧时间和音轨。四个画面中的 5× 标注来自源文件。
 - [SafeLab](https://changwinde.github.io/SafeLab/) 使用完整的[项目主页演示](https://changwinde.github.io/SafeLab/assets/videos/hero_bg_1.mp4)，由 60 降至 24 帧/秒。
 
 字体采用 DM Sans、Newsreader 和 Allura，授权文件位于 `assets/fonts/`。早期主页参考了 [Plain Academic](https://github.com/mavroudisv/plain-academic) 和 [Toru Lin](https://toruowo.github.io/)。

@@ -16,12 +16,11 @@
   <link rel="preload" href="assets/fonts/dmsans.woff2" as="font" type="font/woff2" crossorigin>
   <script>
     try {
-      if (localStorage.getItem('yuhan-language') === 'zh-CN') document.documentElement.lang = 'zh-CN'
       if (localStorage.getItem('yuhan-theme') === 'dark') document.documentElement.dataset.theme = 'dark'
     } catch {}
   </script>
-  <link rel="stylesheet" href="assets/site.css?v=3">
-  <script src="assets/site.js?v=3" defer></script>
+  <link rel="stylesheet" href="assets/site.css?v=4">
+  <script src="assets/site.js?v=4" defer></script>
   <script src="assets/analytics.js" defer></script>
 </head>
 <body>
@@ -39,7 +38,6 @@
       <symbol id="i-project" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.6"/><ellipse cx="12" cy="12" rx="4.3" ry="9.6"/><path d="M2.6 12h18.8"/></symbol>
       <symbol id="i-up" viewBox="0 0 24 24"><path d="M12 20V4m-7 7 7-7 7 7"/></symbol>
       <symbol id="i-close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
-      <symbol id="i-translate" viewBox="0 0 24 24"><path d="M3 5h12M9 3v2m3 0c-1 6-4.2 10-9 12m3-9c1 3 2.8 5.2 5.3 7M12 21l5-12 5 12m-8-4h6"/></symbol>
     </defs>
   </svg>
   <a class="skip" href="#main"><span class="en" lang="en">Skip to content</span><span class="zh" lang="zh-CN">跳至正文</span></a>
@@ -52,7 +50,6 @@
         <a href="#experience"><span class="en" lang="en">Experience</span><span class="zh" lang="zh-CN">个人经历</span></a>
       </div>
       <div class="tools" hidden>
-        <button id="language" type="button"><svg class="icon translate" aria-hidden="true"><use href="#i-translate"/></svg><span class="en" lang="zh-CN">中文</span><span class="zh" lang="en">EN</span></button>
         <button id="theme" type="button">
           <span class="light-only"><svg class="icon moon" aria-hidden="true"><use href="#i-moon"/></svg><span class="sr-only"><span class="en" lang="en">Dark mode</span><span class="zh" lang="zh-CN">深色模式</span></span></span>
           <span class="dark-only"><svg class="icon sun" aria-hidden="true"><use href="#i-sun"/></svg><span class="sr-only"><span class="en" lang="en">Light mode</span><span class="zh" lang="zh-CN">浅色模式</span></span></span>
@@ -141,9 +138,9 @@
         </article>
 
         <article id="autoserl" aria-labelledby="autoserl-title">
-          <a class="preview" href="assets/demos/autoserl.mp4?v=original" aria-haspopup="dialog" data-name="AutoSERL">
+          <a class="preview" href="assets/demos/autoserl.mp4?v=4" aria-haspopup="dialog" data-name="AutoSERL">
             <span class="sr-only"><span class="en" lang="en">Watch the AutoSERL demo</span><span class="zh" lang="zh-CN">查看 AutoSERL 演示</span></span>
-            <video muted loop playsinline preload="none" poster="assets/demos/autoserl.webp?v=original" aria-hidden="true"></video>
+            <video muted loop playsinline preload="none" poster="assets/demos/autoserl.webp?v=4" aria-hidden="true"></video>
             <span class="zoom"><svg class="icon expand" aria-hidden="true"><use href="#i-expand"/></svg></span>
           </a>
           <div class="details">
